@@ -63,7 +63,7 @@ iOS 17+ · Xcode 26 · SwiftUI + SwiftData · no dependencies
 
 An offline app that estimates construction materials and cost: concrete, steel, bricks, mortar, plaster, tiles, paint and earthwork. Includes projects, rate lists and 8 languages.
 
-iOS 17+ · Xcode 26 · no dependencies · [demo video](https://github.com/eeshuu/BuildCalc-demo)
+iOS 17+ · Xcode 26 · no dependencies · [demo video](https://github.com/dheerendradev/BuildCalc-demo)
 
 ## Global Radio
 
@@ -71,7 +71,7 @@ iOS 17+ · Xcode 26 · no dependencies · [demo video](https://github.com/eeshuu
 
 A ready-to-publish radio app that streams 50,000+ live stations from 240+ countries, with an FM-style tuner, genres, favourites and a sleep timer. No server and no API key needed.
 
-iOS 17+ · Xcode 26 · SwiftUI + AVFoundation · [demo video](https://github.com/eeshuu/globalradio-ios-app-demo)
+iOS 17+ · Xcode 26 · SwiftUI + AVFoundation · [demo video](https://github.com/dheerendradev/globalradio-ios-app-demo)
 
 ## SoulMatch
 
@@ -79,7 +79,7 @@ iOS 17+ · Xcode 26 · SwiftUI + AVFoundation · [demo video](https://github.com
 
 A matrimony app front end: onboarding, OTP login, a 5-step profile setup, matches, discover, interests, chat, horoscope matching and premium plans. It runs on built-in sample data, ready to connect to your own backend.
 
-SwiftUI · [demo video and all screens](https://github.com/eeshuu/matrimony-ios-app-demo)
+SwiftUI · [demo video and all screens](https://github.com/dheerendradev/matrimony-ios-app-demo)
 
 ## Lottie Animations
 
@@ -91,6 +91,6 @@ SwiftUI · [demo video and all screens](https://github.com/eeshuu/matrimony-ios-
 ---
 
 ### About me
-I build privacy-minded iOS apps and maintain open-source Swift packages: [DesignSystemKit](https://github.com/eeshuu/DesignSystemKit), [SecureStorageKit](https://github.com/eeshuu/SecureStorageKit) and [AppLoggerKit](https://github.com/eeshuu/AppLoggerKit).
+I build privacy-minded iOS apps and maintain open-source Swift packages: [DesignSystemKit](https://github.com/dheerendradev/DesignSystemKit), [SecureStorageKit](https://github.com/dheerendradev/SecureStorageKit) and [AppLoggerKit](https://github.com/dheerendradev/AppLoggerKit).
 
 Source code for the templates is sold separately and is not in this repository.
